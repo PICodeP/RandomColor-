@@ -1,0 +1,37 @@
+@media (max-width:700px){
+      html{
+            overflow: auto;
+      }
+
+      .bg{
+            animation: none;
+            top: 0;
+            bottom: -1400px !important;
+            filter: contrast(2);
+      }
+
+      .count{
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 50px;  
+      }
+      .count div{
+            position: unset;
+            margin: unset;
+            width: 180px !important;
+            height: 180px !important;
+      }
+
+      .count .keyv{
+            width: 345px !important;
+            height: 149px !important;
+      }
+
+      .count .oran{
+            width: 345px !important;
+            height: 165px !important;
+      }
+}

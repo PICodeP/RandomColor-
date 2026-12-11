@@ -1,0 +1,117 @@
+body{
+      overflow: hidden;
+}
+
+.bg{
+      position: absolute;
+      opacity: 0.9;
+      top: 0;
+      right: 0;
+      left: 0;
+      bottom: 0;
+      z-index: -1;
+      background: url(samakhor/اسپاش.jpeg);
+      animation: move 10s linear infinite;
+      filter: contrast(4);
+}
+
+.tir{
+      background: url(samakhor/تیر.png);
+      width: 80px;
+      height: 80px;
+      margin-top: 38%;
+      margin-left: 6%;
+}
+
+.zoh{
+      background: url(samakhor/زهره);
+      width: 120px;
+      height: 120px;
+      margin-top: 30%;
+      margin-left: 17%;
+}
+
+.zam{
+      background: url(samakhor/زمین.png);
+      width: 120px;
+      height: 120px;
+      margin-top: 18%;
+      margin-left: 28%;
+}
+
+.bah{
+      background: url(samakhor/بهرام.png);
+      width: 90px;
+      height: 90px;
+      margin-top: 25%;
+      margin-left: 42%;
+}
+
+.perg{
+      background: url(samakhor/پرگیس.png);
+      width: 280px;
+      height: 280px;
+      margin-top: 1%;
+      margin-left: 39%;
+}
+
+.keyv{
+      background: url(samakhor/کیوان.png);
+      width: 345px;
+      height: 149px;
+      margin-top: 3%;
+      margin-left: 65%;
+      transform: rotate(10deg);
+}
+
+.oran{
+      background: url(samakhor/اورانوس.png);
+      width: 213px;
+      height: 100px;
+      margin-top: 22.3%;
+      margin-left: 60%;
+      transform: rotate(10deg);
+}
+
+.nept{
+      background: url(samakhor/نپتون.png);
+      width: 120px;
+      height: 120px;
+      margin-top: 33.3%;
+      margin-left: 73%;
+}
+
+.pluto{
+      background: url(samakhor/پلوتو.png);
+      width: 30px;
+      height: 30px;
+      margin-top: 40.3%;
+      margin-left: 93%;
+}
+
+.tir,
+.zoh,
+.zam,
+.bah,
+.perg,
+.keyv,
+.oran,
+.nept,
+.pluto{
+      position: absolute;
+      background-size: cover;
+      background-repeat: no-repeat;
+      transition: all 4s;
+}
+
+.tir:hover,
+.zoh:hover,
+.zam:hover,
+.bah:hover,
+.perg:hover,
+.keyv:hover,
+.oran:hover,
+.nept:hover,
+.pluto:hover{
+      transform: rotate(720deg);
+}

@@ -1,0 +1,144 @@
+body{
+      background-color: black;
+      animation: fadeinanimation 3s ease 1;
+      overflow: hidden;
+}
+
+p{
+      color: white;
+      width: 50%;
+      text-align: center;
+      margin: auto;
+      padding-top: 5%;
+      line-height: 2;
+      font-size: 15px;
+      font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+      animation: opacity 3s linear;
+}
+
+.tir{
+      background: url(../styleha/samakhor/تیر.png);      
+}
+
+.zoh{
+      background: url(../styleha/samakhor/زهره);      
+}
+
+.zam{
+      background: url(../styleha/samakhor/زمین.png);      
+}
+
+.bah{
+      background: url(../styleha/samakhor/بهرام.png);      
+}
+
+.perg{
+      background: url(../styleha/samakhor/پرگیس.png);      
+}
+
+.keyv{
+      background: url(../styleha/samakhor/کیوان.png);
+      width: 100px;
+      width: 382.5px !important;
+      height: 165px !important;
+      animation: rotation 8s  linear infinite, dontmove2 3s linear 1 !important;
+      justify-content: center;
+      display: flex;
+      margin-left: 35%;
+      margin-top: 40px;
+      background-size: cover;
+      background-repeat: no-repeat;
+}
+
+.oran{
+      background: url(../styleha/samakhor/اورانوس.png);
+      width: 100px;
+      margin-left: 36% ;
+      width: 346px !important;
+      height: 160px !important;
+      animation: rotation 8s  linear infinite, dontmove3 3s linear 1 !important;
+      display: flex;
+      justify-content: center;
+      margin-top: 40px;
+      background-size: cover;
+      background-repeat: no-repeat;
+}
+
+.nept{
+      background: url(../styleha/samakhor/نپتون.png);      
+}
+
+.pluto{
+      background: url(../styleha/samakhor/پلوتو.png);      
+}
+
+
+.tir,
+.zoh,
+.zam,
+.bah,
+.perg,
+.nept,
+.pluto{
+      display: flex;
+      margin-top: 20px;
+      margin-left: 42%;
+      width: 200px;
+      height: 200px;
+      background-size: cover;
+      background-repeat: no-repeat;
+      animation: rotation 8s  linear infinite, dontmove 3s linear 1 ;
+}
+
+nav{
+      position: absolute;
+      top: 0;
+      left: 0;
+      bottom: 0;
+      right: 83%;
+      background: linear-gradient(to bottom, rgb(35, 101, 172), rgb(160, 131, 223));
+      border-radius: 0 30% 200% 0;
+      animation: sideanimation 3.5s linear 1;
+}
+
+.in-nav{
+      margin-top: 12%;
+      text-align: left;
+      text-justify: auto;
+
+}
+
+.in-nav div a{
+      text-transform: capitalize;
+      text-decoration: none;
+      color: antiquewhite;
+      font-family: cursive;
+      margin-left: 12%;
+      line-height: 3;
+}
+
+.side-flex{
+      display: flex;
+      align-items: center;
+      gap: 10px;
+}
+
+.side-img{
+      width: 20px;
+      height: 20px;
+
+}
+
+.kionos{
+      width: 100px;
+}
+
+.side-img-fix{
+      width: 40px;
+      height: 17px;
+}
+
+.inside{
+      color: rgb(230, 0, 173) ! important;
+      font-size: 16px;
+}

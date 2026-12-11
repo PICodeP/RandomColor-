@@ -1,0 +1,67 @@
+@keyframes move{
+      from {
+            margin-top: -1920px;
+      }
+}
+
+@keyframes rotation{
+      from{
+            transform: rotate(-1080deg);
+      }
+}
+
+@keyframes dontmove{
+      from{
+            margin-left: -45%;
+      }
+      to{
+            margin-left: 42%;
+      }
+}
+
+@keyframes dontmove2{
+      from{
+            margin-left: -45%;
+      }
+      to{
+            margin-left: 35%;
+      }
+}
+
+@keyframes dontmove3{
+      from{
+            margin-left: -45%;
+      }
+      to{
+            margin-left: 36%;
+      }
+}
+
+
+@keyframes fadeinanimation{
+      0%{
+            background-color: whitesmoke;
+      }
+
+      100%{
+            background-color: black;
+      }
+}
+
+@keyframes opacity{
+      from{
+            opacity: 0;
+            padding-top: 30%;
+      }
+      to{
+            opacity: 1;
+      }
+}
+
+@keyframes sideanimation{
+      from{
+            left: -100%;
+            right: 180%;
+      }
+
+}
