@@ -1,0 +1,56 @@
+* {
+    font-family: gandom;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    background-color: rgb(35, 35, 35);
+    min-width: 100%;
+    min-height: 100vh;
+}
+
+.ospord {
+    background-color: #fff;
+    min-width: 100vw;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgb(0 0 0 / 50%);
+}
+
+.jabe {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    padding-top: 20px;
+    border: 1px rgb(242, 238, 230) solid;
+    border-radius: 3px;
+    width: 25%;
+    height: 45vh;
+    background: rgba(32, 1, 59, 0.5);
+}
+
+.panjare {
+    border: #43c1da 1px solid;
+    width: 17.5vw;
+    height: 25vh;
+    box-shadow: 0 0 5px 5px;
+    margin-bottom: 10vh;
+    border-radius: 3px;
+}
+
+.dokme {
+    width: 17.5vw;
+    border: #fff 1px solid;
+    border-radius: 5px;
+    height: 5vh;
+    position: absolute;
+    top: 75%;
+    cursor: pointer;
+    font-size: 2vh;
+}
